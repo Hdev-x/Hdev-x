@@ -19,3 +19,11 @@
 여러 거래소의 실시간 암호화폐 시세, 차트, 호가와 보유 자산을 한곳에서 확인할 수 있는 웹 서비스
 
 `Java` `Spring Boot` `WebSocket` `React` `TypeScript`
+
+### Team Project
+
+**Kopang (코팡) · 4인 팀**  
+고객 이탈 위험을 감지하고 맞춤 대응의 효과를 측정하는 커머스 서비스  
+이탈 방지 배치 처리와 관리자 대시보드, 대응 효과 리포트 개발 담당
+
+`Java` `Spring Boot` `MyBatis` `React` `TypeScript`
