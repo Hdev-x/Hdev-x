@@ -3,7 +3,7 @@
 일상과 작업에서 마주하는 불편을 해결하기 위해 제품을 만듭니다.  
 직접 기획하고 개발하며, 사용하는 과정에서 발견한 문제를 개선해 나갑니다.
 
-### Projects
+## Projects
 
 #### WYBU · 위뷰
 
@@ -35,7 +35,7 @@ AI Agent Workbench — 아이디어를 구체화하고 작업의 흐름을 관�
 
 </dd></dl>
 
-### Team Project
+## Team Project
 
 #### Kopang · 코팡 · 4인 팀
 
