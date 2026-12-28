@@ -15,7 +15,7 @@
 
 `TypeScript` `React Native` `Expo` `Supabase`
 
-**[Bubit](https://github.com/Hdev-x/Bubit)**  
+**Bubit**  
 여러 거래소의 실시간 암호화폐 시세, 차트, 호가와 보유 자산을 한곳에서 확인할 수 있는 웹 서비스
 
 `Java` `Spring Boot` `WebSocket` `React` `TypeScript`
